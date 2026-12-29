@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.cache/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+*.local
+.DS_Store
+android/.gradle/
+android/local.properties
+android/app/build/
+android/build/
+android/capacitor-cordova-android-plugins/build/

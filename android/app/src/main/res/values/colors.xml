@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Reset Breathing navy palette (mirrors src/styles/global.css tokens). -->
+    <color name="colorPrimary">#0B1728</color>
+    <color name="colorPrimaryDark">#050A13</color>
+    <color name="colorAccent">#74EBDD</color>
+</resources>
