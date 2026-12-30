@@ -251,8 +251,7 @@ Pacing correctness comes from a small, pure core rather than from browser timers
 
 ## Strict local isolation
 
-Everything needed to develop, test, and package lives inside this folder. Nothing was
-installed globally and no system-wide configuration was changed.
+Everything needed to develop, test, and package lives inside this folder.
 
 | What | Where |
 | --- | --- |
@@ -291,6 +290,6 @@ installed globally and no system-wide configuration was changed.
   default `false`). All storage access is guarded with `try/catch`.
 - **Comfort note.** `Stop and breathe normally if you feel dizzy; shorten or skip holds if uncomfortable.`
   It can be dismissed and stays dismissed on that device; clearing site data or
-  reinstalling the app brings it back.
+ reinstalling the app brings it back.
 - **Not a medical device.** Reset Breathing is a pacing aid; stop and breathe normally if
   you feel dizzy, and shorten or skip holds if uncomfortable.
